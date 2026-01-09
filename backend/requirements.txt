@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-multipart
+google-generativeai
+pymongo
+python-dotenv
+pydantic
+pydantic-settings
+metaphone
+python-Levenshtein
